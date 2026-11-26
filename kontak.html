@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | Fitri Sumarliah</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --navy: #0f172a;
+            --amber: #d97706;
+            --gold: #fbbf24;
+            --indigo: #4338ca;
+            --bg-page: #f8fafc;
+            --text-dark: #1e293b;
+            --text-soft: #64748b;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+        }
+
+        h1,
+        h2,
+        h3,
+        .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .top-nav {
+            background: rgba(15, 23, 42, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid rgba(251, 191, 36, 0.25);
+        }
+
+        .nav-item {
+            color: #e2e8f0 !important;
+            font-weight: 500;
+            font-size: 0.92rem;
+        }
+
+        .nav-item:hover,
+        .nav-active {
+            color: var(--gold) !important;
+            background: rgba(255, 255, 255, 0.06) !important;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #b45309 100%);
+            color: #ffffff;
+            padding: 115px 24px 60px;
+            text-align: center;
+        }
+
+        .contact-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+            border: 1px solid #e2e8f0;
+            height: 100%;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.92rem;
+            margin-top: 6px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: var(--amber);
+        }
+
+        .btn-submit {
+            background: linear-gradient(135deg, #d97706, #ea580c);
+            color: #ffffff;
+            border: none;
+            padding: 13px 26px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+        }
+
+        .site-footer {
+            background: var(--navy);
+            color: #94a3b8;
+            padding: 36px 24px;
+            text-align: center;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="w3-top">
+        <div class="w3-bar top-nav w3-padding-small">
+            <div class="w3-content" style="max-width: 1160px;">
+                <a href="index.html" class="w3-bar-item w3-button nav-item serif-font"
+                    style="font-size: 1.35rem; font-weight: 700;">
+                    Fitri<span style="color: #fbbf24;">.</span>
+                </a>
+                <div class="w3-right w3-hide-small w3-hide-medium">
+                    <a href="index.html" class="w3-bar-item w3-button nav-item">Beranda</a>
+                    <a href="tentang-saya.html" class="w3-bar-item w3-button nav-item">Tentang Saya</a>
+                    <a href="keahlian.html" class="w3-bar-item w3-button nav-item">Keahlian</a>
+                    <a href="pengalaman-pkl.html" class="w3-bar-item w3-button nav-item">Pengalaman PKL</a>
+                    <a href="kontak.html" class="w3-bar-item w3-button nav-item nav-active">Kontak</a>
+                </div>
+                <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large nav-item"
+                    onclick="toggleNav()">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+        </div>
+        <div id="mobileNav" class="w3-bar-block w3-hide w3-hide-large" style="background: #1e293b;">
+            <a href="index.html" class="w3-bar-item w3-button nav-item">Beranda</a>
+            <a href="tentang.html" class="w3-bar-item w3-button nav-item">Tentang Saya</a>
+            <a href="keahlian.html" class="w3-bar-item w3-button nav-item">Keahlian</a>
+            <a href="pengalaman.html" class="w3-bar-item w3-button nav-item">Pengalaman PKL</a>
+            <a href="kontak.html" class="w3-bar-item w3-button nav-item nav-active">Kontak</a>
+        </div>
+    </div>
+
+    <header class="page-header">
+        <div class="w3-content" style="max-width: 900px;">
+            <h1 style="font-size: 2.5rem; margin: 0 0 10px;">Hubungi <span style="color: #fbbf24;">Saya</span></h1>
+            <p style="color: #e2e8f0; margin: 0; font-size: 0.98rem;">
+                Terbuka untuk peluang kerja sama tata boga modern, pelayanan F&B, maupun proyek web.
+            </p>
+        </div>
+    </header>
+
+    <main class="w3-content" style="max-width: 1120px; padding: 56px 24px 20px;">
+        <div class="w3-row-padding">
+            <div class="w3-col l5 m12 w3-margin-bottom">
+                <div class="contact-card">
+                    <h2 style="font-size: 1.4rem; margin: 0 0 14px; color: var(--navy);">Informasi Kontak</h2>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" style="background: #fef3c7; color: #d97706;">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.8rem; color: var(--text-soft);">Nama Lengkap</div>
+                            <strong>Fitri Sumarliah</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" style="background: #e0e7ff; color: #4338ca;">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.8rem; color: var(--text-soft);">Email</div>
+                            <strong>fitri.sumarliah@email.com</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" style="background: #ffedd5; color: #ea580c;">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.8rem; color: var(--text-soft);">Domisili</div>
+                            <strong>solo, kota surakarta</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w3-col l7 m12 w3-margin-bottom">
+                <div class="contact-card">
+                    <h2 style="font-size: 1.4rem; margin: 0 0 14px; color: var(--navy);">Kirim Pesan</h2>
+                    <form onsubmit="kirimPesan(event)">
+                        <label style="font-size: 0.88rem; font-weight: 500;">Nama Anda</label>
+                        <input type="text" id="namaPengirim" class="input-field" placeholder="Masukkan nama Anda"
+                            required>
+
+                        <label style="font-size: 0.88rem; font-weight: 500;">Email Anda</label>
+                        <input type="email" id="emailPengirim" class="input-field" placeholder="nama@email.com"
+                            required>
+
+                        <label style="font-size: 0.88rem; font-weight: 500;">Pesan</label>
+                        <textarea id="isiPesan" rows="4" class="input-field"
+                            placeholder="Tuliskan keperluan atau pesan Anda..." required></textarea>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fa-solid fa-paper-plane" style="margin-right: 8px;"></i>Kirim Pesan
+                        </button>
+                    </form>
+                    <div id="statusPesan"
+                        style="margin-top: 14px; font-size: 0.9rem; font-weight: 500; color: #15803d;"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p style="margin: 0; color: #f8fafc; font-weight: 600;">Fitri Sumarliah</p>
+        <p style="margin: 6px 0 0; font-size: 0.85rem;">© 2026 Portofolio Pribadi • Kontak</p>
+    </footer>
+
+    <script>
+        function toggleNav() {
+            var el = document.getElementById("mobileNav");
+            if (el.className.indexOf("w3-show") === -1) {
+                el.className += " w3-show";
+            } else {
+                el.className = el.className.replace(" w3-show", "");
+            }
+        }
+        function kirimPesan(e) {
+            e.preventDefault();
+            var nama = document.getElementById("namaPengirim").value;
+            document.getElementById("statusPesan").innerText = "Terima kasih, " + nama + ". Pesan Anda telah tercatat.";
+            e.target.reset();
+        }
+    </script>
+</body>
+
+</html>

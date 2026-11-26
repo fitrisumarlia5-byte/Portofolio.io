@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | Fitri Sumarliah</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --navy: #0f172a;
+      --slate: #1e293b;
+      --amber: #d97706;
+      --gold: #fbbf24;
+      --terracotta: #ea580c;
+      --cream: #fffbeb;
+      --bg-page: #f8fafc;
+      --text-dark: #1e293b;
+      --text-soft: #64748b;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      margin: 0;
+      padding: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    .serif-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .top-nav {
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid rgba(251, 191, 36, 0.25);
+    }
+
+    .nav-item {
+      color: #e2e8f0 !important;
+      font-weight: 500;
+      font-size: 0.92rem;
+      transition: all 0.25s ease;
+    }
+
+    .nav-item:hover,
+    .nav-active {
+      color: var(--gold) !important;
+      background: rgba(255, 255, 255, 0.06) !important;
+    }
+
+    .hero-banner {
+      background: linear-gradient(125deg, #0f172a 0%, #1e293b 48%, #7c2d12 85%, #b45309 100%);
+      color: #ffffff;
+      padding: 120px 24px 90px;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(251, 191, 36, 0.16);
+      color: var(--gold);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .avatar-ring {
+      width: 245px;
+      height: 245px;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, #fbbf24, #ea580c, #38bdf8);
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.45);
+      display: inline-block;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #0f172a;
+    }
+
+    .btn-warm {
+      background: linear-gradient(135deg, #d97706, #ea580c);
+      color: #ffffff !important;
+      padding: 13px 26px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      box-shadow: 0 10px 20px rgba(217, 119, 6, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-warm:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 25px rgba(217, 119, 6, 0.4);
+    }
+
+    .btn-ghost {
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      color: #ffffff !important;
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.25s ease;
+    }
+
+    .btn-ghost:hover {
+      background: #ffffff;
+      color: var(--navy) !important;
+    }
+
+    .quick-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+
+    .quick-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+    }
+
+    .icon-badge {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 18px;
+    }
+
+    .site-footer {
+      background: var(--navy);
+      color: #94a3b8;
+      padding: 36px 24px;
+      text-align: center;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="w3-top">
+    <div class="w3-bar top-nav w3-padding-small">
+      <div class="w3-content" style="max-width: 1160px;">
+        <a href="index.html" class="w3-bar-item w3-button nav-item serif-font"
+          style="font-size: 1.35rem; font-weight: 700;">
+          Fitri<span style="color: #fbbf24;">.</span>
+        </a>
+        <div class="w3-right w3-hide-small w3-hide-medium">
+          <a href="index.html" class="w3-bar-item w3-button nav-item nav-active">Beranda</a>
+          <a href="tentang.html" class="w3-bar-item w3-button nav-item">Tentang Saya</a>
+          <a href="keahlian.html" class="w3-bar-item w3-button nav-item">Keahlian</a>
+          <a href="pengalaman.html" class="w3-bar-item w3-button nav-item">Pengalaman PKL</a>
+          <a href="kontak.html" class="w3-bar-item w3-button nav-item">Kontak</a>
+        </div>
+        <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large nav-item"
+          onclick="toggleNav()">
+          <i class="fa fa-bars"></i>
+        </a>
+      </div>
+    </div>
+    <div id="mobileNav" class="w3-bar-block w3-hide w3-hide-large" style="background: #1e293b;">
+      <a href="index.html" class="w3-bar-item w3-button nav-item nav-active">Beranda</a>
+      <a href="tentang.html" class="w3-bar-item w3-button nav-item">Tentang Saya</a>
+      <a href="keahlian.html" class="w3-bar-item w3-button nav-item">Keahlian</a>
+      <a href="pengalaman.html" class="w3-bar-item w3-button nav-item">Pengalaman PKL</a>
+      <a href="kontak.html" class="w3-bar-item w3-button nav-item">Kontak</a>
+    </div>
+  </div>
+
+  <header class="hero-banner">
+    <div class="w3-content" style="max-width: 1160px;">
+      <div class="w3-row-padding" style="display: flex; flex-wrap: wrap; align-items: center;">
+        <div class="w3-col l7 m12">
+          <div class="badge-pill">
+            <i class="fa-solid fa-utensils"></i>
+            <span>Tata Boga Modern • Hospitality • Sistem Informasi</span>
+          </div>
+          <h1 style="font-size: 3.1rem; line-height: 1.18; margin: 0 0 18px;">
+            Fitri <span style="color: #fbbf24;">Sumarliah</span>
+          </h1>
+          <p style="font-size: 1.05rem; color: #e2e8f0; line-height: 1.75; margin-bottom: 28px; max-width: 590px;">
+            Kreator kuliner modern yang memadukan estetika hidangan kontemporer, keramahan pelayanan prima di industri
+            F&B, serta pemahaman sistem informasi untuk mendukung operasional dan pemasaran digital.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="tentang.html" class="btn-warm">Profil Lengkap</a>
+            <a href="pengalaman.html" class="btn-ghost">Pengalaman PKL</a>
+          </div>
+        </div>
+        <div class="w3-col l5 m12 w3-center w3-margin-top">
+          <div class="avatar-ring">
+            <img src="img/Fitri.jpeg" alt="Foto Profil Fitri Sumarliah" class="avatar-img">
+          </div>
+          <div style="margin-top: 16px;">
+            <span
+              style="display: inline-block; background: rgba(15, 23, 42, 0.75); color: #fde68a; padding: 6px 16px; border-radius: 999px; font-size: 0.85rem; border: 1px solid rgba(251, 191, 36, 0.35);">
+              <i class="fa-solid fa-location-dot" style="margin-right: 6px; color: #fbbf24;"></i>solo, surakarta
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="w3-content" style="max-width: 1160px; padding: 64px 24px 20px;">
+    <div class="w3-row-padding">
+      <div class="w3-col l4 m6 s12 w3-margin-bottom">
+        <div class="quick-card" style="border-top: 4px solid #d97706;">
+          <div class="icon-badge" style="background: #fef3c7; color: #d97706;">
+            <i class="fa-solid fa-cake-candles"></i>
+          </div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0 0 10px;">Tata Boga Modern</h3>
+          <p style="color: var(--text-soft); font-size: 0.92rem; line-height: 1.65;">
+            Pengembangan kreasi pastry, bakery, plating kontemporer, serta standar kebersihan dan penyajian hidangan
+            masa kini.
+          </p>
+          <a href="keahlian.html" style="color: #d97706; font-weight: 600; text-decoration: none; font-size: 0.9rem;">
+            Lihat Keahlian →
+          </a>
+        </div>
+      </div>
+
+      <div class="w3-col l4 m6 s12 w3-margin-bottom">
+        <div class="quick-card" style="border-top: 4px solid #ea580c;">
+          <div class="icon-badge" style="background: #ffedd5; color: #ea580c;">
+            <i class="fa-solid fa-concierge-bell"></i>
+          </div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0 0 10px;">6 Bulan PKL Waitress</h3>
+          <p style="color: var(--text-soft); font-size: 0.92rem; line-height: 1.65;">
+            Pengalaman langsung melayani tamu, koordinasi pesanan meja, dan menjaga standar keramahan di Zuka Saung Iga
+            Konro.
+          </p>
+          <a href="pengalaman-pkl.html"
+            style="color: #ea580c; font-weight: 600; text-decoration: none; font-size: 0.9rem;">
+            Detail PKL →
+          </a>
+        </div>
+      </div>
+
+      <div class="w3-col l4 m12 s12 w3-margin-bottom">
+        <div class="quick-card" style="border-top: 4px solid #0284c7;">
+          <div class="icon-badge" style="background: #e0f2fe; color: #0284c7;">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0 0 10px;">Web & Sistem Informasi</h3>
+          <p style="color: var(--text-soft); font-size: 0.92rem; line-height: 1.65;">
+            Mahasiswi S1 Sistem Informasi dengan kemampuan merancang halaman web responsif serta pencatatan data
+            operasional.
+          </p>
+          <a href="kontak.html" style="color: #0284c7; font-weight: 600; text-decoration: none; font-size: 0.9rem;">
+            Hubungi Saya →
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p style="margin: 0; color: #f8fafc; font-weight: 600;">Fitri Sumarliah</p>
+    <p style="margin: 6px 0 0; font-size: 0.85rem;">© 2026 Portofolio Pribadi • Tata Boga Modern & Sistem Informasi</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      var el = document.getElementById("mobileNav");
+      if (el.className.indexOf("w3-show") === -1) {
+        el.className += " w3-show";
+      } else {
+        el.className = el.className.replace(" w3-show", "");
+      }
+    }
+  </script>
+</body>
+
+</html>

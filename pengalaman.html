@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengalaman PKL | Fitri Sumarliah</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --navy: #0f172a;
+      --amber: #d97706;
+      --gold: #fbbf24;
+      --terracotta: #c2410c;
+      --bg-page: #f8fafc;
+      --text-dark: #1e293b;
+      --text-soft: #64748b;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      margin: 0;
+      padding: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    .serif-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .top-nav {
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid rgba(251, 191, 36, 0.25);
+    }
+
+    .nav-item {
+      color: #e2e8f0 !important;
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+
+    .nav-item:hover,
+    .nav-active {
+      color: var(--gold) !important;
+      background: rgba(255, 255, 255, 0.06) !important;
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, #0f172a 0%, #431407 55%, #b45309 100%);
+      color: #ffffff;
+      padding: 115px 24px 60px;
+      text-align: center;
+    }
+
+    .exp-card {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 36px;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
+      border: 1px solid #e2e8f0;
+      border-left: 6px solid var(--amber);
+    }
+
+    .duration-badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1px solid #fcd34d;
+    }
+
+    .task-list {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+    }
+
+    .task-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid #f1f5f9;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    .task-list li:last-child {
+      border-bottom: none;
+    }
+
+    .task-icon {
+      color: #d97706;
+      margin-top: 4px;
+    }
+
+    .metric-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .site-footer {
+      background: var(--navy);
+      color: #94a3b8;
+      padding: 36px 24px;
+      text-align: center;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="w3-top">
+    <div class="w3-bar top-nav w3-padding-small">
+      <div class="w3-content" style="max-width: 1160px;">
+        <a href="index.html" class="w3-bar-item w3-button nav-item serif-font"
+          style="font-size: 1.35rem; font-weight: 700;">
+          Fitri<span style="color: #fbbf24;">.</span>
+        </a>
+        <div class="w3-right w3-hide-small w3-hide-medium">
+          <a href="index.html" class="w3-bar-item w3-button nav-item">Beranda</a>
+          <a href="tentang.html" class="w3-bar-item w3-button nav-item">Tentang Saya</a>
+          <a href="keahlian.html" class="w3-bar-item w3-button nav-item">Keahlian</a>
+          <a href="pengalaman.html" class="w3-bar-item w3-button nav-item nav-active">Pengalaman PKL</a>
+          <a href="kontak.html" class="w3-bar-item w3-button nav-item">Kontak</a>
+        </div>
+        <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large nav-item"
+          onclick="toggleNav()">
+          <i class="fa fa-bars"></i>
+        </a>
+      </div>
+    </div>
+    <div id="mobileNav" class="w3-bar-block w3-hide w3-hide-large" style="background: #1e293b;">
+      <a href="index.html" class="w3-bar-item w3-button nav-item">Beranda</a>
+      <a href="tentang-saya.html" class="w3-bar-item w3-button nav-item">Tentang Saya</a>
+      <a href="keahlian.html" class="w3-bar-item w3-button nav-item">Keahlian</a>
+      <a href="pengalaman-pkl.html" class="w3-bar-item w3-button nav-item nav-active">Pengalaman PKL</a>
+      <a href="kontak.html" class="w3-bar-item w3-button nav-item">Kontak</a>
+    </div>
+  </div>
+
+  <header class="page-header">
+    <div class="w3-content" style="max-width: 900px;">
+      <h1 style="font-size: 2.5rem; margin: 0 0 10px;">Pengalaman <span style="color: #fbbf24;">PKL</span></h1>
+      <p style="color: #fde68a; margin: 0; font-size: 0.98rem;">
+        Praktik Kerja Lapangan di industri kuliner dan pelayanan tamu secara langsung.
+      </p>
+    </div>
+  </header>
+
+  <main class="w3-content" style="max-width: 1120px; padding: 56px 24px 20px;">
+    <div class="exp-card">
+      <div class="w3-row-padding">
+        <div class="w3-col l8 m12">
+          <span class="duration-badge"><i class="fa-regular fa-calendar-check" style="margin-right: 6px;"></i>Durasi
+            PKL: 6 Bulan</span>
+          <h2 style="font-size: 1.75rem; margin: 14px 0 6px; color: var(--navy);">Waitress</h2>
+          <h3
+            style="font-size: 1.15rem; font-family: 'Poppins', sans-serif; font-weight: 600; color: #c2410c; margin: 0 0 14px;">
+            <i class="fa-solid fa-store" style="margin-right: 6px;"></i>Zuka Saung Iga Konro
+          </h3>
+          <p style="color: var(--text-soft); font-size: 0.94rem; line-height: 1.75; margin: 0;">
+            Selama 6 bulan menjalani Praktik Kerja Lapangan sebagai <em>Waitress</em> di Zuka Saung Iga Konro, saya
+            terlibat langsung dalam operasional pelayanan tamu harian, pengelolaan alur pesanan makanan dan minuman,
+            serta penjagaan kenyamanan dan kebersihan area saung maupun ruang makan.
+          </p>
+
+          <ul class="task-list">
+            <li>
+              <i class="fa-solid fa-circle-check task-icon"></i>
+              <span>Menyambut tamu dengan ramah, membantu pemilihan menu, dan mencatat pesanan secara akurat untuk
+                setiap meja atau saung.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check task-icon"></i>
+              <span>Mengantarkan hidangan utama, minuman, serta pelengkap secara tepat waktu dengan penyajian yang rapi
+                dan higienis.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check task-icon"></i>
+              <span>Menjaga koordinasi cepat antara bagian pelayanan dan tim dapur agar pesanan tamu berjalan lancar
+                terutama saat jam ramai.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check task-icon"></i>
+              <span>Melakukan <em>clear-up</em>, penataan ulang meja, serta memastikan kebersihan lingkungan tetap
+                terjaga demi kenyamanan pengunjung.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="w3-col l4 m12 w3-margin-top">
+          <div class="metric-box">
+            <div style="font-size: 2rem; font-weight: 700; color: #b45309;">6 Bulan</div>
+            <div style="font-size: 0.88rem; color: #78350f; font-weight: 500;">Masa Praktik Kerja Lapangan</div>
+          </div>
+          <div class="metric-box" style="background: #fff7ed; border-color: #fed7aa;">
+            <div style="font-size: 1.15rem; font-weight: 700; color: #c2410c;">Zuka Saung Iga Konro</div>
+            <div style="font-size: 0.85rem; color: #9a3412; margin-top: 4px;">Posisi: Waitress / Front Service</div>
+          </div>
+          <div class="metric-box" style="background: #f0fdf4; border-color: #bbf7d0;">
+            <div style="font-size: 1.05rem; font-weight: 700; color: #15803d;">Kompetensi Terasah</div>
+            <div style="font-size: 0.84rem; color: #166534; margin-top: 4px;">Komunikasi Tamu, Ketangkasan, Kerja Tim &
+              Kebersihan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p style="margin: 0; color: #f8fafc; font-weight: 600;">Fitri Sumarliah</p>
+    <p style="margin: 6px 0 0; font-size: 0.85rem;">© 2026 Portofolio Pribadi • Pengalaman PKL</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      var el = document.getElementById("mobileNav");
+      if (el.className.indexOf("w3-show") === -1) {
+        el.className += " w3-show";
+      } else {
+        el.className = el.className.replace(" w3-show", "");
+      }
+    }
+  </script>
+</body>
+
+</html>
